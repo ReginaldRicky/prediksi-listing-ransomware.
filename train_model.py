@@ -1,4 +1,4 @@
-from src.ransomware_ml import train_project
+from ransomware_ml import train_project
 
 if __name__ == "__main__":
     result = train_project()
