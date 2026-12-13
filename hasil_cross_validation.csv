@@ -1,0 +1,4 @@
+Model,Rata-rata RMSE,Standar Deviasi RMSE
+Linear Regression,18.001428,4.584821
+Random Forest,18.832656,4.597724
+Gradient Boosting,20.64233,5.260692

@@ -1,0 +1,7 @@
+Fitur,Koefisien
+lag_1,0.0495
+lag_7,0.099
+lag_14,0.011
+lag_28,-0.001
+day_of_week,-1.9669
+month,0.0235

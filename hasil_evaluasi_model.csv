@@ -1,0 +1,3 @@
+Model,MAE,RMSE,R2,WAPE (%)
+Linear Regression,12.9222,19.044,0.0418,50.1758
+Baseline lag_7,16.1099,23.6998,-0.484,62.5534
