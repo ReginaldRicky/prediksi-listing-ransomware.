@@ -4,7 +4,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import streamlit as st
 import pandas as pd
 import matplotlib.pyplot as plt
-from src.ransomware_ml import train_project
+from ransomware_ml import train_project
 
 st.set_page_config(page_title="Prediksi Listing Ransomware", page_icon="📈", layout="wide")
 st.title("Prediksi Jumlah Listing Ransomware Harian")
